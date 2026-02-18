@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+}
+
+.header {
+    background-color: #1f2933;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+#app {
+    padding: 30px;
+    min-height: 60vh;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #e5e7eb;
+}
+
+.loading {
+    text-align: center;
+    font-style: italic;
+}
